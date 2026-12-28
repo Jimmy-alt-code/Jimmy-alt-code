@@ -1,7 +1,7 @@
 ## Hi there 👋
 # 👋 Hi, I'm Irfan Fakir
 
-🎓 2nd Year B.Tech student in Artificial Intelligence & Data Science  
+🎓 3rd Year B.Tech student in Artificial Intelligence & Data Science  
 🧠 Passionate about building intelligent AI agents using LLMs  
 💻 Currently mastering: Python, LangChain, HuggingFace, OpenAI API  
 📚 Learning Deep Learning, NLP, and Reinforcement Learning  
